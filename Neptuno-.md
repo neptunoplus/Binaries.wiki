@@ -1,4 +1,4 @@
-## Welcome to the Neptunoplus wiki!!!
+## Welcome to the Neptuno+ wiki!!!
 
 ### Fpga:
 
