@@ -1,0 +1,45 @@
+## Welcome to the Neptunoplus wiki!!!
+
+### Fpga:
+
+QMTECH FPGA Intel Cyclone IV EP4CGX150
+EP4CGX150DF27I7N
+
+Frecuencia de cristal externo 50MHz
+
+150K celdas lógicas
+
+Flash Winbond SPI W25Q128 integrado, código de configuración de usuario de 16MB
+
+SDRAM Winbond de 32MB
+
+3 interruptores de usuario
+
+3 LEDS de usuario
+
+JTAG cabezal de paso de 10P y 2,54mm;
+
+dimensiones: 6,7 cm x 8,4 cm;
+
+La fuente de alimentación : 2A @ 5V DC, el tipo de cabezal DC: 5,5mm x 2,1mm;
+
+
+### Main features
+
+Dual DB9 ports
+
+Vga888 dac
+
+i2s sound
+
+zx spectrum like expansion port
+
+two PS/2 ports
+
+one USB port
+
+EAR input
+
+VGA connector
+
+etc..
