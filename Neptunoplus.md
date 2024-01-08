@@ -9,6 +9,8 @@ QMTECH FPGA Intel Cyclone IV EP4CGX150
 
 Vga888 dac
 
+2 MB sram
+
 i2s sound
 
 2 DB9 ports
