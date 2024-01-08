@@ -1,6 +1,7 @@
 ## Welcome to the Neptuno+ wiki!!!
 
 ### Fpga:
+![EP4CGX15 copia](https://github.com/neptunoplus/Binaries/assets/31018768/66f2f32b-2a5d-4421-80ad-bb27217acb90)
 
 QMTECH FPGA Intel Cyclone IV EP4CGX150
 EP4CGX150DF27I7N
