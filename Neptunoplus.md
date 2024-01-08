@@ -1,6 +1,34 @@
 ## Welcome to the Neptuno+ wiki!!!
 
-### Fpga:
+![small](https://github.com/neptunoplus/Binaries/assets/31018768/75669ab6-b193-43bf-a39e-8754d484eb81)
+
+### Main features
+----------------------------
+
+QMTECH FPGA Intel Cyclone IV EP4CGX150
+
+Vga888 dac
+
+i2s sound
+
+2 DB9 ports
+
+2 PS/2 ports
+
+USB port
+
+EAR input
+
+VGA connector
+
+zx spectrum like expansion port
+
+etc..
+
+
+### About Fpga:
+----------------------
+
 ![EP4CGX15 copia](https://github.com/neptunoplus/Binaries/assets/31018768/66f2f32b-2a5d-4421-80ad-bb27217acb90)
 
 QMTECH FPGA Intel Cyclone IV EP4CGX150
@@ -18,29 +46,8 @@ SDRAM Winbond de 32MB
 
 3 LEDS de usuario
 
-JTAG cabezal de paso de 10P y 2,54mm;
+JTAG cabezal de paso de 10P y 2,54mm
 
-dimensiones: 6,7 cm x 8,4 cm;
+dimensiones: 6,7 cm x 8,4 cm
 
-La fuente de alimentación : 2A @ 5V DC, el tipo de cabezal DC: 5,5mm x 2,1mm;
-
-
-### Main features
-
-Dual DB9 ports
-
-Vga888 dac
-
-i2s sound
-
-zx spectrum like expansion port
-
-two PS/2 ports
-
-one USB port
-
-EAR input
-
-VGA connector
-
-etc..
+La fuente de alimentación : 2A @ 5V DC, el tipo de cabezal DC: 5,5mm x 2,1mm
