@@ -7,26 +7,33 @@
 
 QMTECH FPGA Intel Cyclone IV EP4CGX150
 
-Vga888 dac
+•2 DB9 joystick ports compatible with Genesis
 
-2 MB sram
+•PS/2 keyboard and mouse
 
-i2s sound
+•VGA video output (RGB888), and optionally can be Scart with cable or adapter not included
 
-2 DB9 ports
+•USB port for keyboard, mouse and game controllers
 
-2 PS/2 ports
+•EAR input
 
-USB port
+•3.5mm jack audio output (I2S based on PCM5122 and sigma-delta)
 
-EAR input
+•microSD card socket. microSD not included
 
-VGA connector
+•on/off switch
 
-zx spectrum like expansion port
+•Edge connector, compatible with spectrum
 
-etc..
+•JTAG connector2 DB9 joystick ports compatible with Genesis
 
+•32MB Winbond W9825G6KH-6 SDRAM
+
+•150K cells Altera FPGA EP4CGX150 Cyclone IV
+
+•RP2040 based middle board with MiST firmware
+
+•RTC with battery
 
 ### About Fpga:
 ----------------------
