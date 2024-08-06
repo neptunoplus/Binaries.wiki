@@ -3,9 +3,7 @@
 
 * [Manual del Usuario]() en desarrollo
 
-* [NeptUNO+]()
-
-* [Características Fpga]()
+* [NeptUNO+ características](https://github.com/neptunoplus/Binaries/wiki/Neptunoplus)
 
 **FPGA Cores**
 ----------------------------------------------------
