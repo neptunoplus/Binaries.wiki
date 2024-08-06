@@ -17,5 +17,5 @@
 * Neptuno+
 > * [Manual del Usuario]()
 
-* Computers
+* Ordenadores
 > * [Mega65]()
