@@ -13,12 +13,12 @@
 3 Aparecera un Menu con 3 opciones, elegir la número 2 SDCARD FDISK+/FORMAT UTILITY
 ![photo_2024-05-31_20-41-51](https://github.com/user-attachments/assets/3a554c1f-e8c9-4785-814e-954c276f9111)
 
-4 Aparecera una pantalla con los datos de vuestra SD, seleccionais 1 para la SD1 y tecleais "DELETE EVERYTHING" y enter. La SD se formateará y creará un particioón oculta usada para salvar la configuración del core y otra para meter los ficheros.
+4 Aparecera una pantalla con los datos de vuestra SD, seleccionais 1 para la SD1 y tecleais "DELETE EVERYTHING" y enter. La SD se formateará y creará un partición oculta usada para salvar la configuración del core y otra para meter los ficheros.
 ![sdcard_util](https://github.com/user-attachments/assets/de06126d-cb8d-47ca-8554-996195e330b1)
 
 
 
-5 Apagar la neptUNO+, sacar la SD y copiar en ella los ficheros de la SD del github (SD_Mega65_files_without_ROM), volvéis a copiar el core renombreado a core.rbf y también la ROM (MEGA65.ROM)
+5 Apagar la neptUNO+, sacar la SD y copiar en ella los ficheros de la SD del github (SD_Mega65_files_without_ROM), volvéis a copiar el core renombrado a core.rbf y también la ROM (MEGA65.ROM)
 
 6 Meter la SD en la neptUNO+, encenderla y a disfrutar de este magnífico core
 ![photo_2024-08-06_19-44-08](https://github.com/user-attachments/assets/3beb629c-4ef4-4229-90ee-f26e06f0ac8b)
