@@ -30,7 +30,7 @@
 
 ---------------
 
-* Usar Teclado y raton PS2
+* Usar Teclado y ratón PS2
 
 * Mandos db9
 
