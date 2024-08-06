@@ -1,8 +1,5 @@
 **neptUNO+ Wiki**
 ----------------------------------------------------
-
-* [Manual del Usuario]() en desarrollo
-
 * [NeptUNO+ características](https://github.com/neptunoplus/Binaries/wiki/Neptunoplus)
 
 **FPGA Cores**
@@ -15,4 +12,10 @@
 > * [SDRAM module for neptUNO+]()
 > * [Mega65 Addon]() ... en desarrollo
 
+**Manuales**
+----------------------------------------------------
+* Neptuno+
+> * [Manual del Usuario]()
 
+* Computers
+> * [Mega65]()
