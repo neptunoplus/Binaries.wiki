@@ -23,7 +23,7 @@
 6 Meter la SD en la neptUNO+, encenderla y a disfrutar de este magnífico core
 ![photo_2024-08-06_19-44-08](https://github.com/user-attachments/assets/3beb629c-4ef4-4229-90ee-f26e06f0ac8b)
 
-7 Si quereis configurar algo más, arrancar de nuevo la neptuno+ con el ALT izquierda pulsado y os aparecerea un menu como este. Cambiad a vuestro antojo
+7 Si quereis configurar algo más, arrancar de nuevo la neptuno+ con el ALT izquierda pulsado y os aparecerá un menu como este. Cambiad a vuestro antojo
 ![photo_2024-05-31_20-53-51](https://github.com/user-attachments/assets/7af378c1-dba1-4b9c-a35d-f60d8bfd88c8)
 
 #### Notas
