@@ -108,7 +108,29 @@
         - Super Puzzle Fighter II Turbo (Euro 960529)
         - Super Street Fighter II Turbo (World 940223)
         - Super Street Fighter II_ The New Challengers (World 931005)
-    
+    * KARNOV
+        - Chelnov - Atomic Runner (World)
+        - Karnov (US, rev 6)
+        - Wonder Planet (Japan)        
+    * KIWI
+        -      
+    * NINJA
+        - 
+    * PANG
+        - 
+    * ROADF
+        -
+    * S16
+        - 
+    * S16B
+        -
+    * SECTNZ
+        - 
+    * SLYSPY
+        -
+    * VARIOUS
+        - 
+
 * Alpha Densi M68000 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Alpha%20Densi%20M68000%20Hardware)
     - Gang Wars
     - Gold Medalist (Set 1, Alpha68k II PCB)
