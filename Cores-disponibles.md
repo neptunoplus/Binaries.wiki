@@ -35,15 +35,80 @@
 # Arcades
 ----------------------------------
 * jotego [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego)
-    - 
-    -
-    -
-    -
-    -
-    -
-    -
-    -
-
+    * Aliens
+        - Aliens (World set 1)
+        - Crime Fighters (World 2 players)
+        - Gang Busters (set 1)
+        - Super Contra (set 1)
+        - Thunder Cross (set 1)
+    * BUBL
+        - Bubble Bobble (japan, Ver 0.1)
+        - Tokio - Scramble Formation (newer)
+    * COP
+        - Hippodrome (US)
+        - Robocop (World revision 4)
+    * CPS1
+        - 1941_ Counter Attack (World 900227)
+        - Adventure Quiz Capcom World 2 (Japan 920611)
+        - Captain Commando (World 911202)
+        - Carrier Air Wing (World 901012)
+        - Dynasty Wars (USA, B-Board 89624B-_)
+        - Final Fight (World, set 1)
+        - Forgotten Worlds (World, newer)
+        - Ghouls'n Ghosts (World)
+        - Gulun.Pa! (Japan 931220 L) (prototype)
+        - Knights of the Round (World 911127)
+        - Magic Sword_ Heroic Fantasy (World 900725)
+        - Magical Pumpkin_ Puroland de Daibouken (Japan 960712)
+        - Magical Pumpkin_ Puroland de Daibouken (Japan 960712)
+        - Mega Man_ The Power Battle (CPS1, USA 951006)
+        - Mega Twins (World 900619)
+        - Mercs (World 900302)
+        - Nemo (World 901130)
+        - Pang! 3 (Euro 950601)   
+        - Pnickies (Japan 940608)
+        - Pokonyan! Balloon (Japan 940322)
+        - Quiz & Dragons_ Capcom Quiz Game (USA 920701)
+        - Quiz Tonosama no Yabou 2_ Zenkoku-ban (Japan 950123)
+        - Street Fighter II'_ Champion Edition (World 920513)
+        - Street Fighter II'_ Hyper Fighting (World 921209)
+        - Street Fighter II_ The World Warrior (World 910522)
+        - Street Fighter Zero (CPS Changer, Japan 951020)
+        - Strider (USA, B-Board 89624B-2)
+        - The King of Dragons (World 910805)
+        - Three Wonders (World 910520)
+        - U.N. Squadron (USA)
+        - Varth_ Operation Thunderstorm (World 920714)
+        - Willow (World)
+    * CPS15
+        - Cadillacs and Dinosaurs (World 930201)
+        - Muscle Bomber Duo_ Ultimate Team Battle (World 931206)
+        - Saturday Night Slam Masters (World 930713)
+        - Tenchi wo Kurau II_ Sekiheki no Tatakai (CPS Changer, Japan 921031)
+        - The Punisher (World 930422)
+        - Warriors of Fate (World 921031)
+    * CPS2
+        - 19XX_ The War Against Destiny (Euro 960104)
+        - Alien vs. Predator (Euro 940520)
+        - Battle Circuit (Euro 970319)
+        - Capcom Sports Club (Euro 971017)
+        - Dimahoo (Euro 000121)
+        - Dungeons & Dragons_ Tower of Doom (Euro 940412)
+        - Eco Fighters (World 931203)
+        - Giga Wing (USA 990222)
+        - Janpai Puzzle Choukou (Japan 010820)
+        - Jyangokushi_ Haoh no Saihai (Japan 990527)
+        - Mega Man 2_ The Power Fighters (USA 960708)
+        - Mighty! Pang (Euro 001010)
+        - Progear (USA 010117)
+        - Puzz Loop 2 (Euro 010302)
+        - Quiz Nanairo Dreams_ Nijiirochou no Kiseki (Japan 96086)
+        - Street Fighter Alpha_ Warriors' Dreams (Euro 950727)
+        - Street Fighter Zero 2 Alpha (Asia 960826)
+        - Super Puzzle Fighter II Turbo (Euro 960529)
+        - Super Street Fighter II Turbo (World 940223)
+        - Super Street Fighter II_ The New Challengers (World 931005)
+    
 * Alpha Densi M68000 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Alpha%20Densi%20M68000%20Hardware)
     - Gang Wars
     - Gold Medalist (Set 1, Alpha68k II PCB)
@@ -98,7 +163,7 @@
 * Sega System 1 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Sega%20System%201%20Hardware)
 * SonSon Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/SonSon%20Hardware)
 * Taito Arkanoid [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Taito%20Arkanoid)
-* Tehkan Bomjack [Files]https://github.com/neptunoplus/Binaries/tree/main/Arcade/Tehkan%20Bomjack)
+* Tehkan Bomjack [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Tehkan%20Bomjack)
 * UPL Nova2001_Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/UPL%20Nova2001_Hardware)
 * Universal Mr Do [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Universal%20Mr%20Do)
 * Williams 6809 rev.1 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Williams%206809%20rev.1%20Hardware)
