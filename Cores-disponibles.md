@@ -32,3 +32,18 @@
 * SMS-Nuked [Files](https://github.com/neptunoplus/Binaries/tree/main/Consoles/SMS-Nuked)
 * Super Nintendo [Files](https://github.com/neptunoplus/Binaries/tree/main/Consoles/Snes)
 * TurboGrafx16 / CD [Files](https://github.com/neptunoplus/Binaries/tree/main/Consoles/TurboGrafx16)
+# Arcades
+----------------------------------
+* Alpha Densi M68000 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Alpha%20Densi%20M68000%20Hardware)
+    - Alpha68k
+    - Gang Wars
+    - Gold Medalist (Set 1, Alpha68k II PCB)
+    - Sky Adventure (World)
+    - Sky Soldiers (US)
+    - Super Champion Baseball (J)
+    - Time Soldiers (US Rev 3)
+*  Atari Centipede Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Atari%20Centipede%20Hardware)
+    - Centiped
+    - Centipede (revision 3)
+    - Centipede (revision 4)
+    - Millipede
