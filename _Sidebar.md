@@ -4,7 +4,7 @@
 
 **FPGA Cores**
 ----------------------------------------------------
-> [Listado de Cores]() en desarrollo
+> [Listado de Cores](https://github.com/neptunoplus/Binaries/wiki/Cores-disponibles) en desarrollo
 
 **Hardware**
 ----------------------------------------------------
