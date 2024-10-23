@@ -2,7 +2,7 @@
 ---------------------------------
 * Adam Coleco [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Adam_Coleco)
 * Amstrad PCW [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/AmstradPCW)
-* Commofore Amiga AGA [Files]()
+* Commodore Amiga AGA [Files]()
 * Amstrad 6128 [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Amstrad6128)
 * Atari800XL [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Atari800XL)
 * Commodore C16 [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/C16)
