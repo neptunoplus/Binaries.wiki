@@ -113,17 +113,51 @@
         - Karnov (US, rev 6)
         - Wonder Planet (Japan)        
     * KIWI
-        -      
+        - Arkanoid - Revenge of DOH (World)
+        - Dr. Toppel's Adventure (World)
+        - Extermination (World)
+        - Insector X (World)
+        - Kageki (World)
+        - The NewZealand Story (World, old version) (P0-041A PCB)
     * NINJA
-        - 
+        - Bad Dudes vs. Dragonninja (US revision 1)
+        - Heavy Barrel (World)
     * PANG
-        - 
+        - Block Block (World 911219 Joystick)
+        - Capcom World (Japan)
+        - Dokaben (Japan)
+        - Pang (World)
+        - Super Pang (World 900914)
     * ROADF
-        -
+        - Hyper Sports
+        - Road Fighter (set 1)
     * S16
-        - 
+        - Ace Attacker (Japan, S16A) [FD1094 317-0060]
+        - Action Fighter (World, S16A) [FD1089A 317-0018]
+        - Alex Kidd_ The Lost Stars (Set 2, World, S16A) [No Protection]
+        - Body Slam (World, S16) [8751 317-0015]
+        - Fantasy Zone (Rev A, World, S16A) [No Protection]
+        - Major League (World, S16A) [No Protection]
+        - Quartet (Rev A, 4p, World, S16A) [8751 315-5194]
+        - Quartet 2 (World, S16A) [No Protection]
+        - SDI_ Strategic Defense Initiative (Japan, New Ver., S16A) [FD1089B 317-0027]
+        - Shinobi (Set 6, World, S16A) [No Protection]
+        - Tetris (Set 4, Japan, S16A) [FD1094 317-0093]
     * S16B
-        -
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
     * SECTNZ
         - 
     * SLYSPY
