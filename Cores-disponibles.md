@@ -217,6 +217,7 @@
         - Vigilante (World, Rev E)
         - Vulgus (set 1)
         - Yie Ar Kung-Fu (program code I)
+-----
 * Alpha Densi M68000 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Alpha%20Densi%20M68000%20Hardware)
     - Gang Wars
     - Gold Medalist (Set 1, Alpha68k II PCB)
@@ -241,16 +242,65 @@
     - Squash(Itisa)
     - Super Bagman
 * Crazy Climber Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Crazy%20Climber%20Hardware)
+    - Big Kong
+    - Crazy Climber
+    - Crazy Kong
+    - Crazy Kong Part II
+    - Guzzler
+    - River Patrol
+    - Silver Land
+    - Swimmer
+    - Yamato
 * Data East Express Raider [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Data%20East%20Express%20Raider)
+    - Express Raider (World, Rev 4)
+    - Western Express (Japan, rev 4)
 * Gottlieb QBert Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Gottlieb%20QBert%20Hardware)
+    - Argus
+    - Curve Ball
+    - Insector
+    - Knightmare
+    - Krull
+    - Mad Planets
+    - Qbert Qubes
+    - Tylz.arc
 * Gremlin Blockade Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Gremlin%20Blockade%20Hardware)
+    - Blasto
+    - CoMotion
+    - Hustle
+    - Minesweeper 4 Player
+    - Minesweeper
 * Irem M52 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Irem%20M52%20Hardware)
+    - 
+    - 
+    - 
+    - 
+
 * Irem M57 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Irem%20M57%20Hardware)
+    - 
+    - 
+    - 
 * IremM62 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/IremM62%20Hardware)
+    - 
+    - 
+    - 
 * IremM72 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/IremM72%20Hardware)
+    - 
+    - 
+    - 
+    - 
 * IremM92 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/IremM92%20Hardware)
+    - 
+    - 
+    - 
+    - 
 * Kiwako MrJong [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Kiwako%20MrJong)
+    - 
+    - 
+    - 
+    - 
 * Konami Finalizer [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Finalizer)
+    - 
+    - 
 * Konami Gyruss [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Gyruss)
 * Konami Iron Horse [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Iron%20Horse)
 * Konami Jailbreak [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Jailbreak)
