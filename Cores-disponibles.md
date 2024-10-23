@@ -272,6 +272,8 @@
 * Irem M52 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Irem%20M52%20Hardware)
     - MoonPatrol
     - TraverseUSA
+        - Shotrider
+        - Traverse USA - Zippy Race
 * Irem M57 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Irem%20M57%20Hardware)
     - Tropical Angel
     - New Tropical Angel
@@ -353,8 +355,14 @@
     - Kick
     - Solar Fox
 * Midway MCR 2 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%202)
-    - Journey_MiST
+    - Journey
     - MCR2
+        - Domino Man
+        - Kozmik Krooz'r
+        - Satan's Hollow
+        - Tron
+        -Two Tigers (Tron conversion)
+        - Wacko
 * Midway MCR 3 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%203)
     - Demolition Derby
     - Discs of Tron (Upright)
@@ -365,78 +373,133 @@
     - Tapper (Budweiser, 1-27-84)
     - Timber
 * Namco Pacman Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Pacman%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - Ali Baba and 40 Thieves
+    - Beastie Feastie
+    - Birdiy
+    - Crush Roller
+    - Dream Shopper
+    - Eeek!
+    - Eggor
+    - Eyes
+    - Gorkans
+    - Jump Shot
+    - Lizard Wizard
+    - Mr. TNT
+    - Ms. Pac-Man
+    - Number Crash
+    - Pac-Man Club- Club Lambada
+    - Pac-Man Plus
+    - Pac-Manic Miner
+    - Ponpoko
+    - Puck Man
+    - Super Glob
+    - The Glob
+    - Van-Van Car
+    - Woodpecker
 * Namco Rally X Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Rally%20X%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - Commando (SEGA)
+    - Jungler
+    - Loco-motion
+    - New Rally X
+    - Rally X (32k Ver.)
+    - Tactician
 * Namco Super Pacman Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Super%20Pacman%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - Dig Dug II (New Ver.)
+    - Grobda
+    - Mappy (US)
+    - Motos
+    - Pac & Pal
+    - Pac-Man & Chomp Chomp
+    - Super Pacman
+    - The Tower of Druaga (New Ver.)
 * Nichibutsu Galivan Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Nichibutsu%20Galivan%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - Cosmo Police Galivan (12_26_1985)
+    - Ufo Robo Dangar (4_07_1987) 
 * Nichibutsu M68000 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Nichibutsu%20M68000%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - ArmedF
+        - Armed F (Japan)
+        - Crazy Climber 2 (Japan)
+        - Kozure Ookami (Japan)
+        - Legion - Spinner-87 (World ver 2.03)
+        - Sky Robo
+        - Terra Force (Japan, bootleg with additional Z80)
+        - Terra Force
+    - TerraCresta 
+        - Kid no Hore Hore Daisakusen
+        - Sei Senshi Amatelass
+        - Terra Cresta (YM3526 set 1)
 * Nintendo Radar Scope Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Nintendo%20Radar%20Scope%20Hardware)
-    - 
-    - 
-    - 
-    - 
-
+    - Donkey Kong (US set 1)
+    - Donkey Kong Junior (US set F-2)
+    - Donkey Kong 3 (bootleg on DKJr HW)
+    - Pest Place
+    - Radar Scope
 * Phoenix Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Phoenix%20Hardware)
-    - 
-    - 
-    - 
+    - Capitol
+    - Phoenix
+    - Pleiads (Tehkan)
 * Sega Bank Panic Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Sega%20Bank%20Panic%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - BankPanic
+    - Combat Hawk 
 * Sega System 1 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Sega%20System%201%20Hardware)
-    - 
-    - 
+    - 4-D Warriors (315-5162)
+    - Block Gal (MC-8123B, 317-0029)
+    - Brain
+    - Bullfight (315-5065)
+    - Choplifter (unprotected)
+    - Flicky (128k Version, 315-5051)
+    - Gardia (317-0006)
+    - Heavy Metal (315-5135)
+    - I'm Sorry (315-5110, US)
+    - Mister Viking (315-5041)
+    - My Hero
+    - Pitfall II (315-5093)
+    - Rafflesia (315-5162)
+    - Regulus (315-5033, Rev A.)
+    - SWAT (315-5048)
+    - Sega Ninja (315-5102)
+    - Spatter (315-5xxx)
+    - Star Jacker (Sega)
+    - Star Jacker
+    - TeddyBoy Blues (315-5115, New Ver.)
+    - Toki no Senshi - Chrono Soldier (MC-8123, 317-0040)
+    - Ufo Senshi Yohko Chan (MC-8123, 317-0064)
+    - Up'n Down (315-5030)
+    - Water Match (315-5064)
+    - Wonder Boy (set 1, 315-5177)
+    - Wonder Boy in Monster Land (Japan New Ver., MC-8123, 317-0043)
 * SonSon Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/SonSon%20Hardware)
-    - 
-    - 
-    - 
-
+    - SonSon
 * Taito Arkanoid [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Taito%20Arkanoid)
-    - 
-    - 
-    - 
-    - 
-    - 
+    - Arkanoid (Homebrew, Unlimited Lives)
+    - Arkanoid (Homebrew, Unlimited Lives, Slower)
+    - Arkanoid (JP)
+    - Arkanoid (US, older)
+    - Arkanoid
 * Tehkan Bomjack [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Tehkan%20Bomjack)
-    - 
-    - 
-    - 
-    - 
-    - 
+    - BombJack 
 * UPL Nova2001_Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/UPL%20Nova2001_Hardware)
-    - 
-    - 
-    - 
-    - 
+    - Ninjakun Majou no Bouken
+    - Nova 2001
+    - Penguin-Kun Wars (US)
+    - Raiders5
 * Universal Mr Do [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Universal%20Mr%20Do)
-    - 
-    - 
-    - 
-    - 
-
+    - Mr Do! Fixed
+    - Mr Do!
 * Williams 6809 rev.1 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Williams%206809%20rev.1%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - Defender
+        - Colony 7 (set 1)
+        - Defender (Red label)
+        - Jin
+        - Mayday (set 1)
+    - Robotron
+        - Alien Arena
+        - Bubbles
+        - Joust
+        - Lotto Fun
+        - Playball.arc
+        - Robotron 2084
+        - Sinistar
+        - Speed Ball
+        - Splat
+        - Stargate
