@@ -270,86 +270,100 @@
     - Minesweeper 4 Player
     - Minesweeper
 * Irem M52 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Irem%20M52%20Hardware)
-    - 
-    - 
-    - 
-    - 
-
+    - MoonPatrol
+    - TraverseUSA
 * Irem M57 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Irem%20M57%20Hardware)
-    - 
-    - 
-    - 
+    - Tropical Angel
+    - New Tropical Angel
 * IremM62 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/IremM62%20Hardware)
-    - 
-    - 
-    - 
+    - Battle Road
+    - Horizon
+    - Kid Niki - Radical Ninja
+    - Kung Fu Master
+    - Lode Runner 1
+    - Lode Runner 2
+    - Lode Runner 3
+    - Lode Runner 4
+    - Spelunker 2
+    - Spelunker
+    - Youjyudn
 * IremM72 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/IremM72%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - Air Duel (Japan, M72 hardware)
+    - Air Duel (World, M72 hardware)
+    - Daiku no Gensan (Japan, M84 hardware)
+    - Dragon Breed (Japan, M72 hardware)
+    - Gallop - Armed Police Unit (Japan, M72 hardware)
+    - Hammerin' Harry (US, M84 hardware)
+    - Image Fight (Japan)
+    - Image Fight (World)
+    - Legend of Hero Tonma (Japan)
+    - Mr. HELI no Daibouken (Japan)
+    - Ninja Spirit (Japan)
+    - R-Type (Japan)
+    - R-Type (World)
+    - R-Type II (Japan)
+    - R-Type II (World)
+    - X Multiply (Japan, M72 hardware)
 * IremM92 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/IremM92%20Hardware)
-    - 
-    - 
-    - 
-    - 
+    - Blade Master (World)
+    - Dream Soccer '94 (Japan, M92 hardware)
+    - Gun Force II (US)
+    - Gunforce - Battle Fire Engulfed Terror Island (World)
+    - Hook (World)
+    - In The Hunt (World)
+    - Lethal Thunder (World)
+    - Major Title 2 (World, set 1)
+    - Mystic Riders (World)
+    - Ninja Baseball Bat Man (World)
+    - R-Type Leo (World)
+    - Superior Soldiers (US)
+    - Undercover Cops (World)
 * Kiwako MrJong [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Kiwako%20MrJong)
-    - 
-    - 
-    - 
-    - 
+    - BlockBuster
+    - Crazy Blocks
+    - Mr.Jong
 * Konami Finalizer [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Finalizer)
-    - 
-    - 
-    - 
-    - 
+    - Finalizer - Super Transformation (Set 1)
+    - Finalizer - Super Transformation (Set 2) [bl]
+    - Finalizer - Super Transformation (Set 2)
+    - Finalizer_ Super Transformation (Set 2)
+    - Finalizer_ Super Transformation (bootleg)
+    - Finalizer_ Super Transformation
 * Konami Gyruss [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Gyruss)
-    - 
-    - 
-    - 
-
+    - Gyruss
 * Konami Iron Horse [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Iron%20Horse)
-    - 
-    - 
-    - 
-    - 
+    - Iron Horse
 * Konami Jailbreak [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Jailbreak)
-    - 
-    - 
-    - 
-    - 
-    - 
+    - Green Beret
+    - Jailbreak
+    - Manhattan 24 Bunsyo
+    - Mr. Goemon
+    - Rush'n Attack (US)
 * Konami Pooyan [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Pooyan)
-    - 
-    - 
-    - 
-    - 
+    - pooyan 
 * Konami ScooterShooter [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20ScooterShooter)
-    - 
-    - 
-    - 
-    - 
+    - Scooter Shooter 
 * Konami Time Pilot '84 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Time%20Pilot%20'84)
-    - 
-    - 
-    - 
-    - 
+    - Time Pilot '84 (Set 1)
+    - Time Pilot '84 (Set 2)
+    - Time Pilot '84 (Set 3) 
 * Midway MCR 1 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%201)
-    - 
-    - 
-    - 
-    - 
-
+    - Draw Poker
+    - Kick-Man
+    - Kick
+    - Solar Fox
 * Midway MCR 2 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%202)
-    - 
-    -
-    - 
-    - 
+    - Journey_MiST
+    - MCR2
 * Midway MCR 3 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%203)
-    - 
-    - 
-    - 
-    - 
+    - Demolition Derby
+    - Discs of Tron (Upright)
+    - Max RPM (ver 2)
+    - Power Drive.arc
+    - Rampage (Rev 3).arc
+    - Sarge.arc
+    - Tapper (Budweiser, 1-27-84)
+    - Timber
 * Namco Pacman Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Pacman%20Hardware)
     - 
     - 
