@@ -35,19 +35,19 @@
 # Arcades
 ----------------------------------
 * jotego [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego)
-    * Aliens
+    * Aliens [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/ALIENS)
         - Aliens (World set 1)
         - Crime Fighters (World 2 players)
         - Gang Busters (set 1)
         - Super Contra (set 1)
         - Thunder Cross (set 1)
-    * BUBL
+    * BUBL [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/BUBL)
         - Bubble Bobble (japan, Ver 0.1)
         - Tokio - Scramble Formation (newer)
-    * COP
+    * COP [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/COP)
         - Hippodrome (US)
         - Robocop (World revision 4)
-    * CPS1
+    * CPS1 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/CPS1)
         - 1941_ Counter Attack (World 900227)
         - Adventure Quiz Capcom World 2 (Japan 920611)
         - Captain Commando (World 911202)
@@ -80,14 +80,14 @@
         - U.N. Squadron (USA)
         - Varth_ Operation Thunderstorm (World 920714)
         - Willow (World)
-    * CPS15
+    * CPS15 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/CPS15)
         - Cadillacs and Dinosaurs (World 930201)
         - Muscle Bomber Duo_ Ultimate Team Battle (World 931206)
         - Saturday Night Slam Masters (World 930713)
         - Tenchi wo Kurau II_ Sekiheki no Tatakai (CPS Changer, Japan 921031)
         - The Punisher (World 930422)
         - Warriors of Fate (World 921031)
-    * CPS2
+    * CPS2 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/CPS2)
         - 19XX_ The War Against Destiny (Euro 960104)
         - Alien vs. Predator (Euro 940520)
         - Battle Circuit (Euro 970319)
@@ -108,30 +108,30 @@
         - Super Puzzle Fighter II Turbo (Euro 960529)
         - Super Street Fighter II Turbo (World 940223)
         - Super Street Fighter II_ The New Challengers (World 931005)
-    * KARNOV
+    * KARNOV [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/KARNOV)
         - Chelnov - Atomic Runner (World)
         - Karnov (US, rev 6)
         - Wonder Planet (Japan)        
-    * KIWI
+    * KIWI [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/KIWI)
         - Arkanoid - Revenge of DOH (World)
         - Dr. Toppel's Adventure (World)
         - Extermination (World)
         - Insector X (World)
         - Kageki (World)
         - The NewZealand Story (World, old version) (P0-041A PCB)
-    * NINJA
+    * NINJA [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/NINJA)
         - Bad Dudes vs. Dragonninja (US revision 1)
         - Heavy Barrel (World)
-    * PANG
+    * PANG [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/PANG)
         - Block Block (World 911219 Joystick)
         - Capcom World (Japan)
         - Dokaben (Japan)
         - Pang (World)
         - Super Pang (World 900914)
-    * ROADF
+    * ROADF [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/ROADF)
         - Hyper Sports
         - Road Fighter (set 1)
-    * S16
+    * S16 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/S16)
         - Ace Attacker (Japan, S16A) [FD1094 317-0060]
         - Action Fighter (World, S16A) [FD1089A 317-0018]
         - Alex Kidd_ The Lost Stars (Set 2, World, S16A) [No Protection]
@@ -143,7 +143,7 @@
         - SDI_ Strategic Defense Initiative (Japan, New Ver., S16A) [FD1089B 317-0027]
         - Shinobi (Set 6, World, S16A) [No Protection]
         - Tetris (Set 4, Japan, S16A) [FD1094 317-0093]
-    * S16B
+    * S16B [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/S16B)
         - Alien Syndrome (set 4, System 16B, unprotected)
         - Altered Beast (set 8) (8751 317-0078)
         - Aurail (set 3, US) (unprotected)
@@ -168,55 +168,55 @@
         - Toryumon
         - Tough Turf (set 1, US) (8751 317-0099)
         - Wonder Boy III - Monster Lair (set 6, World, System 16B) (8751 317-0098)
-    * SECTNZ
+    * SECTNZ [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/SECTNZ)
         - Legendary Wings (US set 1)
         - Section Z (set 1)
-    * SLYSPY
+    * SLYSPY [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/SLYSPY)
         -Section Z (set 1)
         - Secret Agent (World revision 3)
-    * VARIOUS
+    * VARIOUS [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/jotego/VARIOUS)
         - 1942 (Revision B)
-        - 1943 Kai_ Midway Kaisen (Japan).arc
-        - 1943_ The Battle of Midway (Euro).arc
-        - 1943_ The Battle of Midway Mark II (US).arc
-        - Bionic Commando (Euro).arc
-        - Black Tiger.arc
-        - Combat School (joystick).arc
-        - Commando (World).arc
-        - Contra (US - Asia, set 1).arc
-        - Double Dragon (Japan).arc
-        - Double Dragon II_ The Revenge (World).arc
-        - Exed Exes.arc
-        - F-1 Dream.arc
-        - Fast Lane.arc
-        - Ghosts'n Goblins (World_ set 1).arc
-        - Gun.Smoke (World, 1985-11-15).arc
-        - Haunted Castle (version M).arc
-        - Karate Champ (US).arc
-        - Kicker.arc
-        - Konami's Ping-Pong.arc
-        - MX5000.arc
-        - Midnight Resistance (World, set 1).arc
-        - Mikie.arc
-        - Out Run (sitdown-upright, Rev B).arc
-        - Pirate Ship Higemaru.arc
-        - Rastan (World Rev 1).arc
-        - Renegade (US).arc
-        - Roc'n Rope.arc
-        - Side Arms - Hyper Dyne (World, 861129).arc
-        - Street Fighter (US, set 1).arc
-        - Super Basketball (version I, encrypted).arc
-        - Super Hang-On (sitdown-upright) (unprotected).arc
-        - The Final Round (version M).arc
-        - The Speed Rumbler (set 1).arc
-        - Tiger Road (US).arc
-        - Toki(World, set 1).arc
-        - Track & Field.arc
-        - Trick Trap (World_).arc
-        - Trojan (US set 1).arc
-        - Vigilante (World, Rev E).arc
-        - Vulgus (set 1).arc
-        - Yie Ar Kung-Fu (program code I).arc
+        - 1943 Kai_ Midway Kaisen (Japan)
+        - 1943_ The Battle of Midway (Euro)
+        - 1943_ The Battle of Midway Mark II (US)
+        - Bionic Commando (Euro)
+        - Black Tiger.
+        - Combat School (joystick)
+        - Commando (World)
+        - Contra (US - Asia, set 1)
+        - Double Dragon (Japan)
+        - Double Dragon II_ The Revenge (World)
+        - Exed Exes
+        - F-1 Dream
+        - Fast Lane
+        - Ghosts'n Goblins (World_ set 1)
+        - Gun.Smoke (World, 1985-11-15)
+        - Haunted Castle (version M)
+        - Karate Champ (US)
+        - Kicker
+        - Konami's Ping-Pong
+        - MX5000
+        - Midnight Resistance (World, set 1)
+        - Mikie
+        - Out Run (sitdown-upright, Rev B)
+        - Pirate Ship Higemaru
+        - Rastan (World Rev 1)
+        - Renegade (US)
+        - Roc'n Rope
+        - Side Arms - Hyper Dyne (World, 861129)
+        - Street Fighter (US, set 1)
+        - Super Basketball (version I, encrypted)
+        - Super Hang-On (sitdown-upright) (unprotected)
+        - The Final Round (version M)
+        - The Speed Rumbler (set 1)
+        - Tiger Road (US)
+        - Toki(World, set 1)
+        - Track & Field
+        - Trick Trap (World_)
+        - Trojan (US set 1)
+        - Vigilante (World, Rev E)
+        - Vulgus (set 1)
+        - Yie Ar Kung-Fu (program code I)
 * Alpha Densi M68000 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Alpha%20Densi%20M68000%20Hardware)
     - Gang Wars
     - Gold Medalist (Set 1, Alpha68k II PCB)
