@@ -342,11 +342,28 @@
 
 * Midway MCR 2 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%202)
     - 
-    -     - 
+    -
+    - 
+    - 
 * Midway MCR 3 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%203)
+    - 
+    - 
+    - 
+    - 
 * Namco Pacman Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Pacman%20Hardware)
+    - 
+    - 
+    - 
+    - 
 * Namco Rally X Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Rally%20X%20Hardware)
+    - 
+    - 
+    - 
+    - 
 * Namco Super Pacman Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Super%20Pacman%20Hardware)
+    - 
+    - 
+    - 
 * Nichibutsu Galivan Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Nichibutsu%20Galivan%20Hardware)
 * Nichibutsu M68000 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Nichibutsu%20M68000%20Hardware)
 * Nintendo Radar Scope Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Nintendo%20Radar%20Scope%20Hardware)
