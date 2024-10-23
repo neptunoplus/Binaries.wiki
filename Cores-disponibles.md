@@ -301,14 +301,48 @@
 * Konami Finalizer [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Finalizer)
     - 
     - 
+    - 
+    - 
 * Konami Gyruss [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Gyruss)
+    - 
+    - 
+    - 
+
 * Konami Iron Horse [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Iron%20Horse)
+    - 
+    - 
+    - 
+    - 
 * Konami Jailbreak [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Jailbreak)
+    - 
+    - 
+    - 
+    - 
+    - 
 * Konami Pooyan [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Pooyan)
+    - 
+    - 
+    - 
+    - 
 * Konami ScooterShooter [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20ScooterShooter)
+    - 
+    - 
+    - 
+    - 
 * Konami Time Pilot '84 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Konami%20Time%20Pilot%20'84)
+    - 
+    - 
+    - 
+    - 
 * Midway MCR 1 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%201)
+    - 
+    - 
+    - 
+    - 
+
 * Midway MCR 2 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%202)
+    - 
+    - 
 * Midway MCR 3 [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Midway%20MCR%203)
 * Namco Pacman Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Pacman%20Hardware)
 * Namco Rally X Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Namco%20Rally%20X%20Hardware)
