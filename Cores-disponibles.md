@@ -144,27 +144,30 @@
         - Shinobi (Set 6, World, S16A) [No Protection]
         - Tetris (Set 4, Japan, S16A) [FD1094 317-0093]
     * S16B
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        -  
+        - Alien Syndrome (set 4, System 16B, unprotected)
+        - Altered Beast (set 8) (8751 317-0078)
+        - Aurail (set 3, US) (unprotected)
+        - Bay Route (set 3, World) (FD1094 317-0116)
+        - Bullet (FD1094 317-0041)
+        - Cotton (set 4, World) (FD1094 317-0181a)
+        - Dunk Shot (Rev C, FD1089A 317-0022)
+        - Dynamite Dux (set 3, World) (FD1094 317-0096)
+        - E-Swat - Cyber Police (set 4, World) (FD1094 317-0130)
+        - Excite League (FD1094 317-0079)
+        - Fantasy Zone II - The Tears of Opa-Opa (System 16C version)
+        - Flash Point (set 2, Japan) (FD1094 317-0127A)
+        - Golden Axe (set 6, US) (8751 317-123A)
+        - MVP (set 2, US) (FD1094 317-0143)
+        - Passing Shot (World, 2 Players) (FD1094 317-0080)
+        - Riot City (Japan)
+        - RyuKyu (Rev A, Japan) (FD1094 317-5023A)
+        - Sonic Boom (FD1094 317-0053)
+        - Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)
+        - Super League (FD1094 317-0045)
+        - Time Scanner (set 2, System 16B)
+        - Toryumon
+        - Tough Turf (set 1, US) (8751 317-0099)
+        - Wonder Boy III - Monster Lair (set 6, World, System 16B) (8751 317-0098)
     * SECTNZ
         - 
     * SLYSPY
