@@ -169,12 +169,54 @@
         - Tough Turf (set 1, US) (8751 317-0099)
         - Wonder Boy III - Monster Lair (set 6, World, System 16B) (8751 317-0098)
     * SECTNZ
-        - 
+        - Legendary Wings (US set 1)
+        - Section Z (set 1)
     * SLYSPY
-        -
+        -Section Z (set 1)
+        - Secret Agent (World revision 3)
     * VARIOUS
-        - 
-
+        - 1942 (Revision B)
+        - 1943 Kai_ Midway Kaisen (Japan).arc
+        - 1943_ The Battle of Midway (Euro).arc
+        - 1943_ The Battle of Midway Mark II (US).arc
+        - Bionic Commando (Euro).arc
+        - Black Tiger.arc
+        - Combat School (joystick).arc
+        - Commando (World).arc
+        - Contra (US - Asia, set 1).arc
+        - Double Dragon (Japan).arc
+        - Double Dragon II_ The Revenge (World).arc
+        - Exed Exes.arc
+        - F-1 Dream.arc
+        - Fast Lane.arc
+        - Ghosts'n Goblins (World_ set 1).arc
+        - Gun.Smoke (World, 1985-11-15).arc
+        - Haunted Castle (version M).arc
+        - Karate Champ (US).arc
+        - Kicker.arc
+        - Konami's Ping-Pong.arc
+        - MX5000.arc
+        - Midnight Resistance (World, set 1).arc
+        - Mikie.arc
+        - Out Run (sitdown-upright, Rev B).arc
+        - Pirate Ship Higemaru.arc
+        - Rastan (World Rev 1).arc
+        - Renegade (US).arc
+        - Roc'n Rope.arc
+        - Side Arms - Hyper Dyne (World, 861129).arc
+        - Street Fighter (US, set 1).arc
+        - Super Basketball (version I, encrypted).arc
+        - Super Hang-On (sitdown-upright) (unprotected).arc
+        - The Final Round (version M).arc
+        - The Speed Rumbler (set 1).arc
+        - Tiger Road (US).arc
+        - Toki(World, set 1).arc
+        - Track & Field.arc
+        - Trick Trap (World_).arc
+        - Trojan (US set 1).arc
+        - Vigilante (World, Rev E).arc
+        - Vulgus (set 1).arc
+        - Yie Ar Kung-Fu (program code I).arc
 * Alpha Densi M68000 Hardware [Files](https://github.com/neptunoplus/Binaries/tree/main/Arcade/Alpha%20Densi%20M68000%20Hardware)
     - Gang Wars
     - Gold Medalist (Set 1, Alpha68k II PCB)
