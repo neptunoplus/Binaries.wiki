@@ -1,5 +1,6 @@
 ### Ordenadores | Computers 
 ---------------------------------
+* Acorn Archimedes [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Acorn_Archimedes)
 * Adam Coleco [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Adam_Coleco)
 * Amstrad PCW [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/AmstradPCW)
 * Commodore Amiga AGA [Files]()
@@ -16,11 +17,13 @@
 * Oric [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Oric)
 * OricTelestrat [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/OricTelestrat)
 * PCXT [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/PCXT)
+* Sharp X68000 [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/X68000)
 * Sinclair QL [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Sinclair%20QL)
 * Sinclair ZX8X [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Sinclair_ZX8X)
 * Spectrum 128K [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/Spectrum128)
 * Spectrum ZX-NEXT [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/ZXN)
 * TS-CONF [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/TSConf)
+* ZEMMIX Neo [Files](https://github.com/neptunoplus/Binaries/tree/main/Computers/ZEMMIX)
 # Videoconsolas | Consoles 
 ---------------------------------
 * Atari 7800 [Files](https://github.com/neptunoplus/Binaries/tree/main/Consoles/Atari%207800)
