@@ -10,12 +10,13 @@
 ----------------------------------------------------
 * Addons
 > * [SDRAM module for neptUNO+]()
-> * [Mega65 Addon]() ... en desarrollo
+> * [Mega65 Addon]() ... NA (en desarrollo)
 
 **Manuales**
 ----------------------------------------------------
 * Neptuno+
-> * [Manual del Usuario]()
+> * [Manual del Usuario]()  NA (en desarrollo)
 > * [Creación de una SD desde cero](https://github.com/neptunoplus/Binaries/wiki/Creacion-SD)
+> * [Configuración Mist.ini]() NA (en desarrollo)
 * Ordenadores
 > * [Mega65](https://github.com/neptunoplus/Binaries/wiki/Mega65)
