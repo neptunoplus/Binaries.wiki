@@ -17,6 +17,6 @@
 * Neptuno+
 > * [Manual del Usuario]()  NA (en desarrollo)
 > * [Creación de una SD desde cero](https://github.com/neptunoplus/Binaries/wiki/Creacion-SD)
-> * [Configuración Mist.ini]() NA (en desarrollo)
+> * [Configuración Mist.ini](https://github.com/neptunoplus/Binaries/wiki/Mist.ini)  (en desarrollo)
 * Ordenadores
 > * [Mega65](https://github.com/neptunoplus/Binaries/wiki/Mega65)
