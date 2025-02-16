@@ -16,6 +16,6 @@
 ----------------------------------------------------
 * Neptuno+
 > * [Manual del Usuario]()
-> * [Creación de una SD desde cero]()
+> * [Creación de una SD desde cero](https://github.com/neptunoplus/Binaries/wiki/Creacion-SD)
 * Ordenadores
 > * [Mega65](https://github.com/neptunoplus/Binaries/wiki/Mega65)
