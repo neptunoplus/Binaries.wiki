@@ -38,6 +38,7 @@ Ni que decir tiene que con -s -h quitamos de nuevo los atributos
 Hay dos opciones principalmente:
 
 1.- La primera sería hacer una carpeta para todos los sistemas. El inconveniente es que generalmente hay que ir buscando las roms (la primera vez que se arranca la neptuno +) navegando hasta la carpeta correcta.
+
 2.- Algunos Cores (no todos) tienen una carpeta asignada por defecto. Por ejemplo megadrive siempre va a mirar automaticamente en la carpeta GENESIS en la raiz de la SD. El inconveniente es que la tarjeta queda menos limpia a la vista y algo más liosa para meter roms nuevas.  
 
 Por supuesto, las directrices que hay que seguir se especifican en cada uno de los cores. Por lo que es recomendable leerse los readme.md de cada uno de ellos para no cometer errores.
